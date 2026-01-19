@@ -1,0 +1,21 @@
+# Bancos de dados locais
+*.db
+*.sqlite
+*.sqlite3
+
+# Outputs de análise
+analysis_output/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Streamlit
+.streamlit/
+
+# Sistema Windows
+Thumbs.db

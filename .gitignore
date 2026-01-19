@@ -3,9 +3,6 @@
 *.sqlite
 *.sqlite3
 
-# Outputs de análise
-analysis_output/
-
 # Cache Python
 __pycache__/
 *.pyc

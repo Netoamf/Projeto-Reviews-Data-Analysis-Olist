@@ -1,0 +1,18 @@
+================================================================================
+TEXT PREPROCESSING SUMMARY
+================================================================================
+
+Preprocessing Steps:
+1. Removed URLs and email addresses
+2. Normalized whitespace
+3. Removed excessive punctuation
+4. Converted to lowercase
+5. Preserved: accents, single punctuation, structure
+
+Records processed: 37,998
+Reviews modified: 33,576 (88.4%)
+
+Structural elements preserved:
+- Exclamation marks: 5,212 reviews
+- Question marks: 529 reviews
+- Uppercase emphasis: 2,258 reviews

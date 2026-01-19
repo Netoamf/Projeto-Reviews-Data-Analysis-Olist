@@ -1,0 +1,30 @@
+================================================================================
+EXPLORATORY DATA ANALYSIS SUMMARY
+================================================================================
+
+Dataset: 37,998 customers
+Features analyzed: 27
+Repurchase rate: 3.82%
+
+STATISTICALLY SIGNIFICANT FEATURES (p < 0.05):
+  - adverb_ratio: diff=-10.14%, p=0.0003
+  - intensifier_ratio: diff=-17.04%, p=0.0026
+  - word_count: diff=-4.64%, p=0.0151
+  - adjective_ratio: diff=+11.39%, p=0.0251
+  - review_score: diff=+2.12%, p=0.0481
+
+Total significant features: 5/9
+
+TOP 5 POSITIVELY CORRELATED FEATURES:
+  - exclamation_ratio: 0.0156
+  - adjective_ratio: 0.0137
+  - review_score: 0.0098
+  - long_words_ratio: 0.0083
+  - uppercase_ratio: 0.0078
+
+TOP 5 NEGATIVELY CORRELATED FEATURES:
+  - review_length: -0.0107
+  - word_count: -0.0108
+  - unique_words: -0.0111
+  - intensifier_ratio: -0.0143
+  - adverb_ratio: -0.0168

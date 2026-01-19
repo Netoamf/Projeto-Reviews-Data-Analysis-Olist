@@ -1,0 +1,14 @@
+================================================================================
+DATA VALIDATION SUMMARY
+================================================================================
+
+Total Records: 37,998
+Unique Customers: 37,998
+Repurchase Rate: 3.82%
+Average Review Score: 3.77/5.0
+Average Orders per Customer: 1.04
+
+Data Quality: PASSED
+- No null values
+- No duplicates
+- All reviews have text content

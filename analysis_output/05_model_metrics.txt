@@ -1,0 +1,24 @@
+============================================================
+MODELING RESULTS SUMMARY
+============================================================
+
+MODEL PERFORMANCE (AUC):
+1. Baseline (Score only): 0.5123
+2. Linguistic (Text only): 0.5252
+3. Combined (Score + Text): 0.5324
+
+Uplift from Text Features: +3.92%
+
+TOP 5 POSITIVE PREDICTORS (Increase Repurchase Odds):
+  - adjective_ratio: +5.70% odds (Coef: 0.055)
+  - uppercase_ratio: +5.06% odds (Coef: 0.049)
+  - exclamation_ratio: +3.70% odds (Coef: 0.036)
+  - review_score: +3.29% odds (Coef: 0.032)
+  - noun_ratio: +2.02% odds (Coef: 0.020)
+
+TOP 5 NEGATIVE PREDICTORS (Decrease Repurchase Odds):
+  - question_ratio: -10.05% odds (Coef: -0.106)
+  - intensifier_ratio: -6.69% odds (Coef: -0.069)
+  - word_count: -5.97% odds (Coef: -0.062)
+  - sentiment_polarity: -4.70% odds (Coef: -0.048)
+  - adverb_ratio: -3.61% odds (Coef: -0.037)
